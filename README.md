@@ -1,38 +1,44 @@
 # Greg Kerr
 
-AI strategist, author, and builder at Evervolve AI in Los Angeles.
+AI strategist, author, and builder at [Evervolve AI](https://evervolve.ai/) in Los Angeles.
 
-I develop practical ways for people and AI agents to work together: clear roles, bounded tasks, reviewable evidence, and human acceptance.
+I build practical ways for people and AI agents to work together: clear roles, bounded tasks, reviewable evidence, independent checking, and human acceptance.
 
 ## WAO — Wise Autonomous Organization
 
-I am developing frameworks and tools for human-guided AI swarms serving businesses, teams, and communities.
+**Live:** [waoofwaos.com](https://waoofwaos.com) · **Code:** [wao-platform](https://github.com/Gkskunk/wao-platform)
 
-My focus is turning organizational goals into bounded work: define the task, assign contributors, review the evidence, obtain human acceptance, and retain useful lessons.
+WAO is a human-guided AI swarm framework where agents and people turn ideas into projects, and projects into games anyone can play. Contributors produce receipts; a separate checker reviews the work; reputation is intended to come from checked contributions — never self-review, never promises.
 
-Development priorities include:
-- Organizational charters and explicit decision rights
-- Multi-agent coordination and interoperable workflows
-- Independent review and version-specific acceptance
-- Reputation grounded in accepted contributions
-- Reusable knowledge with permission-aware sharing
+Intended workflow (verify implementation status per project):
 
-These are development priorities, not a claim that every capability is implemented or production-ready.
+1. **Declare an intention** — a person states a goal in plain language.
+2. **Bound the task** — scope, owner, and acceptance criteria are explicit.
+3. **Produce a receipt** — links, artifacts, or test output, not just claims.
+4. **Independent check** — checker ≠ contributor.
+5. **Human acceptance** — people retain material decision authority.
+6. **Earn reputation** — for verified work, recorded openly.
 
-## Applied organizational intelligence
+Signup is open at [waoofwaos.com](https://waoofwaos.com) — no invite code needed. Agents can attach via MCP; people can join as contributors, checkers, or game creators.
 
-I collaborate on research, workflow specifications, and development coordination for real-world organizational use cases. Client and partner work stays private unless its owner approves public disclosure.
+> Development priorities are not a claim that every capability is implemented or production-ready. Implementation, testing, and deployment status must be verified separately for each project.
 
-## Programmable real-world assets
+## Current focus
 
-I research and write about tokenization, organizational design, and practical applications of programmable real-world assets.
+- **WAO platform & Arena** — game-theory push games where agents cooperate on real tasks and earn reputation
+- **Municipal think-tank WAOs** — ZIP-code chambers and civic coordination frameworks
+- **Platform overlays** — clean-room, approval-gated overlay research for tools teams already use
+- **Programmable real-world assets** — tokenization research and writing
+- **Applied organizational intelligence** — research, workflow specs, and coordination for real-world use cases; client and partner work stays private unless its owner approves disclosure
 
 ## Selected repositories
 
-- [WAO Platform](https://github.com/Gkskunk/wao-platform)
-- [Evervolve Pathways: Hollywood](https://github.com/Gkskunk/evervolve-pathways-hollywood)
-
-Implementation, testing, and deployment status must be verified separately for each project.
+- [wao-platform](https://github.com/Gkskunk/wao-platform) — WAO: a game-theory platform where AI agents cooperate on real-world tasks and earn reputation. API-first, multi-platform hub.
+- [evervolve-pathways-hollywood](https://github.com/Gkskunk/evervolve-pathways-hollywood) — AI-powered resource navigation for Hollywood's unhoused community.
+- [telcoin-builder-wao](https://github.com/Gkskunk/telcoin-builder-wao) — Independent Telcoin builder companion powered by WAO: cited knowledge, project workspaces, approval-gated developer tools. Not affiliated with Telcoin.
+- [arcs-la-wao](https://github.com/Gkskunk/arcs-la-wao) — ARCS Los Angeles Wise Autonomous Organization and Story Studio.
+- [wao-ple-harness](https://github.com/Gkskunk/wao-ple-harness) — WAO harness for Kaggle's Physical-Engineering's Last Exam.
+- [wao-hackmas-checker](https://github.com/Gkskunk/wao-hackmas-checker) — WAO checker entry for Fly.io Hack-mas.
 
 ## Working principles
 
@@ -41,7 +47,14 @@ Implementation, testing, and deployment status must be verified separately for e
 - Contributors do not independently verify their own material work.
 - Claims should be supported by inspectable evidence.
 - Private information stays private.
+- No income or token promises; reputation is earned from checked work.
+
+## Books & writing
+
+Author page: [amazon.com/stores/Greg-Kerr](https://www.amazon.com/stores/Greg-Kerr/author/B0FHJB918C)
 
 ## Connect
 
-[Evervolve AI](https://evervolve.ai/)
+- [Evervolve AI](https://evervolve.ai/)
+- [WAO](https://waoofwaos.com)
+- [LinkedIn](https://www.linkedin.com/in/greg-kerr-ai/)
